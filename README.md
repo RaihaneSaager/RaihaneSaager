@@ -6,12 +6,16 @@
 
 # Raihane Saager <img src= "https://github.com/user-attachments/assets/8210143d-e2b2-446a-8248-9bdf8c96ad3d" width="40" height="40">
 </div>
-- 👋 Hi, I’m @RaihaneSaager
-- 👀 I’m interested in data analysis and HTML.
-- 🌱 I’m currently learning HTML and CSS.
-- 📫 How to reach me <a href="https://www.linkedin.com/in/raihane-saager-/" target="_blank" >Meu LinkedIn</a>
-- 😄 Pronouns: she/her
-- ⚡ Fun fact: I have a degree in Management Processes and I am finishing the Young Programmer project course. I am also a freshman in Systems Analysis and Development.
+### Hi, I'm Raihane Saager! 👋
+
+- 💻 I'm interested in Software Development and Technology.
+- 🌱 I'm currently learning HTML, CSS, JavaScript, and programming logic.
+- 🎓 I have a degree in Management Processes and Instructional Design.
+- 📚 I'm studying Systems Analysis and Development.
+- 🎨 I have experience with Educational Technology, E-learning, and Digital Content Creation.
+- 🛠️ Tools & Technologies: HTML, CSS, JavaScript, Git, GitHub, Moodle, Canva, and Genially.
+- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/raihane-saager-/)
+- 😄 Pronouns: She/Her
 
 <!---
 RaihaneSaager/RaihaneSaager is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.

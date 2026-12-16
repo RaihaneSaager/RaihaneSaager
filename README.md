@@ -119,3 +119,15 @@ Projeto de estudos voltado à estruturação e estilização de páginas web com
 **💜 Aprendendo todos os dias. Construindo a cada passo.**
 
 </div>
+
+---
+
+## 🐍 Minha jornada no GitHub
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/RaihaneSaager/RaihaneSaager/output/github-snake.svg" width="100%" alt="Minha cobrinha rosa do GitHub" />
+
+</div>
+
+---

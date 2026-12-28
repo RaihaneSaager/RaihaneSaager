@@ -50,18 +50,19 @@ Minha trajetória profissional me proporcionou experiências com educação, pro
 
 ## 📊 Estatísticas do GitHub
 
+
 <div align="center">
 
 <table>
 <tr>
 <td width="50%" align="center">
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=RaihaneSaager&show_icons=true&hide_border=true&theme=transparent&bg_color=0D1117&title_color=F472B6&icon_color=F472B6&text_color=FFFFFF" alt="Estatísticas do GitHub" />
+<img width="100%" src="https://github-stats-extended.vercel.app/api?username=RaihaneSaager&show_icons=true&hide_border=true&theme=transparent&bg_color=0D1117&title_color=F472B6&icon_color=F472B6&text_color=FFFFFF" alt="Estatísticas do GitHub" />
 
 </td>
 <td width="50%" align="center">
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RaihaneSaager&layout=compact&hide_border=true&theme=transparent&bg_color=0D1117&title_color=F472B6&text_color=FFFFFF" alt="Linguagens mais utilizadas" />
+<img width="100%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=RaihaneSaager&layout=compact&hide_border=true&theme=transparent&bg_color=0D1117&title_color=F472B6&text_color=FFFFFF" alt="Linguagens mais utilizadas" />
 
 </td>
 </tr>
